@@ -3,6 +3,9 @@ Home for Ticket Cleaner GLPI plugin
 
 See wiki for filter explanations: https://github.com/tomolimo/ticketcleaner/wiki
 
+## 5.0.0
+GLPI 11.0 compatible release
+
 ## 4.0.3
 GLPI 10.0 compatible release
 
